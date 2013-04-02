@@ -30,8 +30,8 @@ inline i64 golomb_n3(i64 n) {
 int main() {
     i64 sum = 0;
     init_golomb();
-	for(int i = 1; i < N; i++) sum += golomb_n3(i);
-	printf("g[%d^3] = %llu\n", N-1, golomb_n3(N-1));
+    for(int i = 1; i < N; i++) sum += golomb_n3(i);
+    printf("g[%d^3] = %llu\n", N-1, golomb_n3(N-1));
     printf("sum(g[1 to %d^3]) = %llu\n", N-1, sum);
     return 0;
 }
