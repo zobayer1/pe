@@ -15,7 +15,6 @@ void init_golomb(void) {
     golomb_s[1] = golomb_p[1] = golomb_a[1] = 1;
     for(int i = 2; i < MAX; i++) {
         golomb_a[i] = golomb_a[i - golomb_a[golomb_a[i - 1]]] + 1;
-        golomb_a[i] = golomb_a[i];
         golomb_s[i] = golomb_s[i - 1] + golomb_a[i];
         golomb_p[i] = golomb_p[i - 1] + (i64)golomb_a[i] * i;
     }
