@@ -27,8 +27,8 @@ inline i64 g3(i64 n) {
 
 int main() {
     init();
-	for(int i = 1; i < N; i++) sum += g3(i);
-	printf("g[%d^3] = %llu\n", N - 1, g3(N - 1));
+    for(int i = 1; i < N; i++) sum += g3(i);
+    printf("g[%d^3] = %llu\n", N - 1, g3(N - 1));
     printf("sg[%d^3] = %llu\n", N - 1, sum);
     return 0;
 }
